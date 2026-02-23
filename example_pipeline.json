@@ -1,0 +1,23 @@
+{
+  "steps": [
+    {
+      "type": "PromptStep",
+      "config": {
+        "prompt": "Enter your name:",
+        "model_class": "pipeline.Steps.prompts.NameModel"
+      }
+    },
+    {
+      "type": "CLIToolStep",
+      "config": {
+        "command": "echo Hello,"
+      }
+    },
+    {
+      "type": "OutputStep",
+      "config": {
+        "message": "Pipeline finished! Final output:"
+      }
+    }
+  ]
+}
